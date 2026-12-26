@@ -1,46 +1,53 @@
-# Awesome-FP-A-Budgeting
+<div align="center">
 
-### Top FP&A & Budgeting Ecosystem
+<img src="assets/banner.svg" alt="Awesome FP&A & Budgeting Banner" width="100%"/>
 
+<br/><br/>
 
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-thebbadge&logo=discord&logoColor=white" alt="Discord" /></a>
+<a href="https://github.com/ishandutta2007/Awesome-FP-A-Budgeting/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-FP-A-Budgeting?style=flat-square&logo=github" alt="GitHub Stars"/></a>
+<a href="https://github.com/ishandutta2007/Awesome-FP-A-Budgeting/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+
+</div>
+
+# 📊 Awesome FP&A & Budgeting
+
+### 🚀 Top Financial Planning & Analysis (FP&A), Budgeting & Forecasting Ecosystem
 
 **Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
-
 *Focused on Driver-Based Financial Modeling & Rolling Forecasts, Multi-Dimensional Scenario Planning, Workforce & Headcount Budgeting, Budget-vs-Actual Variance Analysis, Semantic Metric Layers & Spreadsheet-Database Hybrids*  
 
 **Last updated: December 2026**
 
+This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **FP&A (Financial Planning & Analysis) & Budgeting**. These planning engines, spreadsheet-database hybrids, semantic metric layers, and ERP budgeting suites empower CFOs, FP&A analysts, financial controllers, and department heads to build three-statement financial models, manage departmental budgets, simulate what-if cash-flow and headcount scenarios, and automate real-time Budget-vs-Actual variance reporting.
 
+**Examples** include Workday Adaptive Planning, Sage Intacct Planning, Anaplan, Pigment, Mosaic (HiBob FP&A), Vena Solutions, Datarails, Planful, Jirav, and Cube Cloud.
 
-This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **FP&A (Financial Planning & Analysis) & Budgeting**. These planning engines, spreadsheet-database hybrids, semantic metric layers, and ERP budgeting suites empower CFOs, FP&A analysts, and department heads to build three-statement financial models, manage departmental budgets, simulate what-if cash-flow and headcount scenarios, and automate real-time Budget-vs-Actual variance reporting.
-
-
-
-**Examples** include Sage Intacct Planning, Workday Adaptive Planning, Planful, Vena Solutions, Pigment, Datarails, Jirav, Cube Cloud, Mosaic (HiBob FP&A), and Anaplan (the category leaders). 
-
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, multi-dimensional spreadsheet-database & Excel modeling engines (Grist, Univer, xlwings, NocoDB, Baserow), enterprise ERP cost-center budgeting & accounting suites (ERPNext, Odoo Community, Akaunting, Bigcapital), local-first budgeting & plain-text ledger engines (Actual Budget, Firefly III, hledger/Beancount), and semantic BI & statistical forecasting platforms (Cube, Evidence, Metabase, Apache Superset, Nixtla StatsForecast) — ideal for CFOs, FP&A leads, financial controllers, and analytics engineers.
-
-
+**Open-source emphasis**: Heavily expanded with active projects for self-hosting, multi-dimensional spreadsheet-database & Excel modeling engines (Grist, Univer, NocoDB, xlwings), enterprise ERP cost-center budgeting & accounting suites (Odoo Community, ERPNext, Akaunting), local-first budgeting & plain-text ledger engines (Actual Budget, Firefly III, Beancount, hledger), and semantic BI & statistical forecasting platforms (Apache Superset, Metabase, Cube, Evidence, Nixtla StatsForecast).
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
+---
 
+## 📑 Table of Contents
 
-## Table of Contents
+- [🌐 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+---
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+## 🌐 Sector Overview & Market Dynamics
 
-- [How to Contribute](#how-to-contribute)
+The global **FP&A and budgeting software market** is estimated at **$4.5B–$5.5B+ annually** (growing at ~11–13% CAGR), driven by enterprise cloud migration, AI-assisted rolling forecasts, and real-time ERP/HRIS integration. The sector is **moderately fragmented**: while enterprise giants like **Workday Adaptive Planning**, **Anaplan**, and **Sage Intacct** anchor large deployments, a vibrant wave of Excel-native and modern multi-dimensional challengers (**Pigment**, **Vena**, **Datarails**, **Planful**, **Jirav**) plus open-source alternatives compete aggressively across SMB, mid-market, and developer-led finance teams.
 
-- [Disclaimer](#disclaimer)
+---
 
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Product | Description | Company Size (Revenue / Valuation) | Pricing (Starting Tier) | Free Tier / Trial Limits |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,120 +62,81 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Jirav](https://jirav.com)** | All-in-one FP&A software built for SMBs and accounting firms uniting driver-based financial modeling, workforce planning, three-statement forecasting, and KPI dashboards. | ~$128M valuation ($32M+ raised) | Starter $10,000/yr; Professional $15,000/yr; Accounting Firms $50–$150/mo wholesale | No free trial or free tier; scheduled demo & sales consultation required |
 | **[Cube Cloud](https://cube.dev)** | Universal semantic layer and FP&A data hub featuring native Excel and Google Sheets add-ins (`Cube for Excel`) that sync governed warehouse metrics and budgets bi-directionally. | ~$7.9M–$11.5M est. ARR / ~$100M–$250M est. valuation | Starter $40/dev/mo + $0.10/CCU ($99/mo min); Premium $80/dev/mo + $0.25/CCU ($10k/yr min) | Free Forever tier (self-hosted Cube Core or limited cloud testing with capped AI tokens) |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+Sorted by GitHub stars (descending). Click any star badge to view the repository's stargazers!
 
+- **[Apache Superset (`apache/superset`)](https://github.com/apache/superset)** [![GitHub stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+  Enterprise open-source Business Intelligence and data visualization platform layered over financial warehouses to track burn rate, runway, gross margin, and departmental budget variance dashboards.
 
+- **[NocoDB (`nocodb/nocodb`)](https://github.com/nocodb/nocodb)** [![GitHub stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
+  Open-source Airtable alternative that turns any SQL database into a smart spreadsheet-database hybrid for collaborative departmental budget tracking, vendor approvals, and headcount planning.
 
-- **[Grist (`gristlabs/grist-core`)](https://github.com)**  
-
-  Flagship open-source relational spreadsheet-database hybrid (Pigment/Vena/Airtable alternative) combining Excel-compatible and Python formulas, scenario modeling tables, granular ACLs, and dynamic budget dashboards.
-
-
-
-- **[ERPNext (`frappe/erpnext` - Cost-Center Budgeting & Financial Statements)](https://github.com)**  
-
-  Comprehensive 100% open-source enterprise ERP featuring multi-company and cost-center budgeting, monthly budget distribution curves, automated Purchase Order / Expense stop-or-warn budget enforcement, and real-time Budget-vs-Actual reports.
-
-
-
-- **[Odoo Community Edition (`odoo/odoo` - Analytic Accounting & Spreadsheet)](https://github.com)**  
-
+- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source business suite uniting double-entry accounting, analytic cost-center budgets, and native live spreadsheet cells linked directly to General Ledger actuals and forecasts.
 
+- **[Metabase (`metabase/metabase`)](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+  Fast, self-hostable open-source BI tool enabling finance teams to query ERP/accounting databases, build executive KPI dashboards, and schedule automated Budget-vs-Actuals reports.
 
+- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+  Comprehensive 100% open-source enterprise ERP featuring multi-company and cost-center budgeting, monthly budget distribution curves, automated Purchase Order / Expense stop-or-warn budget enforcement, and real-time Budget-vs-Actual reports.
 
-- **[Actual Budget (`actualbudget/actual`)](https://github.com)**  
-
-  Local-first, privacy-focused open-source zero-based budgeting and cash-flow planning engine written in TypeScript offering multi-account reconciliation, scheduled recurring transactions, and custom reports.
-
-
-
-- **[Firefly III (`firefly-iii/firefly-iii`)](https://github.com)**  
-
-  Battle-tested, self-hosted open-source financial manager built with PHP/Laravel supporting double-entry bookkeeping, strict departmental/category budgets, rule-based auto-categorization, and multi-currency tracking.
-
-
-
-- **[Cube (`cube-js/cube`)](https://github.com)**  
-
-  Leading open-source universal semantic layer and headless BI engine providing centralized financial KPI definitions, pre-aggregations, row-level security, and SQL/REST/GraphQL APIs for FP&A reporting.
-
-
-
-- **[Univer (`dream-num/univer`)](https://github.com)**  
-
+- **[Univer (`dream-num/univer`)](https://github.com/dream-num/univer)** [![GitHub stars](https://img.shields.io/github/stars/dream-num/univer?style=social&color=white)](https://github.com/dream-num/univer/stargazers)  
   High-performance open-source enterprise spreadsheet engine written in TypeScript featuring 400+ Excel-compatible financial functions (`NPV`, `IRR`, `XIRR`, `PMT`), pivot tables, and collaborative grids.
 
+- **[Actual Budget (`actualbudget/actual`)](https://github.com/actualbudget/actual)** [![GitHub stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers)  
+  Local-first, privacy-focused open-source zero-based budgeting and cash-flow planning engine written in TypeScript offering multi-account reconciliation, scheduled recurring transactions, and custom reports.
 
+- **[Firefly III (`firefly-iii/firefly-iii`)](https://github.com/firefly-iii/firefly-iii)** [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
+  Battle-tested, self-hosted open-source financial manager built with PHP/Laravel supporting double-entry bookkeeping, strict departmental/category budgets, rule-based auto-categorization, and multi-currency tracking.
 
-- **[xlwings (`xlwings/xlwings`)](https://github.com)**  
+- **[Cube (`cube-js/cube`)](https://github.com/cube-js/cube)** [![GitHub stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers)  
+  Leading open-source universal semantic layer and headless BI engine providing centralized financial KPI definitions, pre-aggregations, row-level security, and SQL/REST/GraphQL APIs for FP&A reporting.
 
-  Premier open-source Python library bridging Microsoft Excel workbooks with live ERP/SQL databases and Python financial models—replacing brittle VBA macros with clean, version-controlled Python UDFs.
+- **[Grist (`gristlabs/grist-core`)](https://github.com/gristlabs/grist-core)** [![GitHub stars](https://img.shields.io/github/stars/gristlabs/grist-core?style=social&color=white)](https://github.com/gristlabs/grist-core/stargazers)  
+  Flagship open-source relational spreadsheet-database hybrid (Pigment/Vena/Airtable alternative) combining Excel-compatible and Python formulas, scenario modeling tables, granular ACLs, and dynamic budget dashboards.
 
+- **[Akaunting (`akaunting/akaunting`)](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+  Free, open-source online accounting software for small businesses and finance teams featuring expense tracking, cash-flow forecasting, invoicing, and multi-currency financial reporting.
 
+- **[Evidence (`evidence-dev/evidence`)](https://github.com/evidence-dev/evidence)** [![GitHub stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers)  
+  Code-driven business intelligence and financial reporting framework that turns SQL queries and Markdown into fast, version-controlled board decks and variance reports.
 
-- **[Akaunting (`akaunting/akaunting`) & Bigcapital (`bigcapitalhq/bigcapital`)](https://github.com)**  
+- **[Beancount (`beancount/beancount`)](https://github.com/beancount/beancount)** [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers)  
+  Double-entry bookkeeping and plain-text accounting language written in Python, ideal for auditable, Git-versioned financial ledgers, balance sheets, and custom forecasting scripts.
 
-  Modern, self-hosted open-source double-entry accounting platforms featuring cash-flow forecasting, vendor bills, expense categorization, and real-time P&L / Balance Sheet reporting.
+- **[Nixtla StatsForecast (`Nixtla/statsforecast`)](https://github.com/Nixtla/statsforecast)** [![GitHub stars](https://img.shields.io/github/stars/Nixtla/statsforecast?style=social&color=white)](https://github.com/Nixtla/statsforecast/stargazers)  
+  Lightning-fast open-source statistical and econometric time-series forecasting library (ARIMA, ETS, Theta) used by FP&A data teams for automated revenue and demand forecasting.
 
+- **[hledger (`simonmichael/hledger`)](https://github.com/simonmichael/hledger)** [![GitHub stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers)  
+  Cross-platform plain-text accounting and budgeting CLI/web tool supporting multi-currency double-entry ledgers, cash-flow statements, and budget-vs-actuals reporting.
 
+- **[xlwings (`xlwings/xlwings`)](https://github.com/xlwings/xlwings)** [![GitHub stars](https://img.shields.io/github/stars/xlwings/xlwings?style=social&color=white)](https://github.com/xlwings/xlwings/stargazers)  
+  Open-source Python library that automates Microsoft Excel and Google Sheets, enabling FP&A analysts to run Monte Carlo simulations, pull ERP data, and refresh financial models programmatically.
 
-- **[hledger (`simonmichael/hledger`) & Beancount (`beancount/beancount` with Fava)](https://github.com)**  
+---
 
-  Auditable, Git-versioned open-source Plain Text Accounting systems enabling finance engineers to model budgets, run balance assertions, and compare `budget vs actual` statements directly in Git.
+## 🤝 How to Contribute
 
+1. Fork this repository.
+2. Add or update an entry in alphabetical/star/size order with factual descriptions and official links.
+3. Open a Pull Request!
 
+---
 
-- **[NocoDB (`nocodb/nocodb`) & Baserow (`bram2w/baserow`)](https://github.com)**  
+## 📈 Star History
 
-  Open-source collaborative spreadsheet-database platforms widely used by finance teams to build departmental budget intake sheets, headcount hiring plans, and approval workflows over PostgreSQL.
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-FP-A-Budgeting&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-FP-A-Budgeting&type=date&legend=top-left)
 
+---
 
+## 💖 Support
 
-- **[StatsForecast (`Nixtla/statsforecast`) & Prophet (`facebook/prophet`)](https://github.com)**  
+Thank you for exploring **Awesome FP&A & Budgeting**! If you found this curated list helpful:
 
-  High-speed open-source Python time-series forecasting libraries enabling FP&A teams to generate driver-based revenue, churn, and seasonal cash-flow projections across thousands of SKUs or business units.
-
-
-
-- **[Evidence (`evidence-dev/evidence`)](https://github.com)**  
-
-  Modern open-source Business Intelligence-as-Code framework building interactive, audit-ready FP&A board packs and Budget-vs-Actual variance reports using Markdown and SQL over DuckDB/PostgreSQL.
-
-
-
-- **[Metabase (`metabase/metabase`) & Apache Superset (`apache/superset`)](https://github.com)**  
-
-  Enterprise open-source Business Intelligence platforms layered over financial databases to visualize burn rate, runway, gross margin, and departmental budget variance dashboards.
-
-
-
-- **[Airbyte (`airbytehq/airbyte`) & dlt (`dlt-hub/dlt`)](https://github.com)**  
-
-  Leading open-source ELT data ingestion tools automatically pulling actuals from Xero, QuickBooks, NetSuite, Stripe, Salesforce, and HRIS systems into a central FP&A warehouse.
-
-
-
-- **[dbt Core (`dbt-labs/dbt-core`)](https://github.com)**  
-
-  Industry-standard open-source SQL transformation framework codifying three-statement financial rollups (P&L, Balance Sheet, Cash Flow), FX currency conversions, and variance logic in Git.
-
-
-
-- **[DuckDB (`duckdb/duckdb`)](https://github.com)**  
-
-  Blazing-fast open-source in-process analytical SQL database capable of querying millions of general ledger rows, Parquet files, and `.xlsx` budget templates in milliseconds.
-
-
-
-- **[Wallos (`ellite/Wallos`)](https://github.com)**  
-
-  Clean, self-hosted open-source recurring subscription and vendor contract tracker helping finance and IT teams forecast software renewals and multi-currency OpEx commitments.
-
-
-
-- **[n8n (`n8n-io/n8n`)](https://github.com)**  
-
-  Self-hostable workflow automation engine connecting budget threshold alerts, departmental submission reminders, ERP actuals syncs, and weekly CFO cash-position digests to Slack/email.
+- ⭐ **Star** this repository to bookmark it and help others discover it.
+- 🍴 **Fork** it to customize your own FP&A stack or contribute new tools.
+- 📣 **Share** it with fellow CFOs, FP&A analysts, controllers, and finance engineers.
+- ☕ **Buy me a coffee / Sponsor** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007) to support ongoing curation and maintenance!

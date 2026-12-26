@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Awesome FP&A and Budgeting Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="50%" stop-color="#111c38"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="50%" stop-color="#93c5fd"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" opacity="0.6"/>
+
+  <!-- Animated Background Orbs -->
+  <circle cx="220" cy="100" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;280;220" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="100;130;100" dur="10s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="220" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;920;980" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="220;180;220" dur="12s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Subtle Forecast Line in Background -->
+  <path d="M 40 270 Q 260 245 450 255 T 820 220 T 1160 170" fill="none" stroke="#38bdf8" stroke-width="2" stroke-opacity="0.25" stroke-dasharray="8 6">
+    <animate attributeName="stroke-dashoffset" from="0" to="-56" dur="4s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Foreground Title & Subtitle (Always Crisp & Unobstructed) -->
+  <g text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="600" y="128" font-size="48" font-weight="800" fill="url(#titleGrad)" letter-spacing="-0.5">
+      Awesome FP&amp;A &amp; Budgeting
+    </text>
+    <text x="600" y="172" font-size="20" font-weight="400" fill="#cbd5e1">
+      Curated SaaS Platforms &amp; Open-Source Financial Planning Ecosystem
+    </text>
+  </g>
+
+  <!-- Feature Pills -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" text-anchor="middle">
+    <g transform="translate(260, 225)">
+      <rect x="-85" y="-16" width="170" height="32" rx="16" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.5"/>
+      <text y="5" fill="#e2e8f0">Driver-Based Modeling</text>
+    </g>
+    <g transform="translate(485, 225)">
+      <rect x="-85" y="-16" width="170" height="32" rx="16" fill="#1e293b" stroke="#34d399" stroke-opacity="0.5"/>
+      <text y="5" fill="#e2e8f0">Scenario Forecasting</text>
+    </g>
+    <g transform="translate(715, 225)">
+      <rect x="-85" y="-16" width="170" height="32" rx="16" fill="#1e293b" stroke="#a78bfa" stroke-opacity="0.5"/>
+      <text y="5" fill="#e2e8f0">Budget-vs-Actuals</text>
+    </g>
+    <g transform="translate(940, 225)">
+      <rect x="-85" y="-16" width="170" height="32" rx="16" fill="#1e293b" stroke="#fbbf24" stroke-opacity="0.5"/>
+      <text y="5" fill="#e2e8f0">Semantic BI Layers</text>
+    </g>
+  </g>
+</svg>
